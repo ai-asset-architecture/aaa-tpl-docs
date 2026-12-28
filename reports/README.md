@@ -352,6 +352,7 @@
 - audits/nightly_governance_20261225_1305.md | Nightly Governance Report (20261225_1305 Asia/Taipei)
 - audits/nightly_governance_20261226_1304.md | Nightly Governance Report (20261226_1304 Asia/Taipei)
 - audits/nightly_governance_20261227_1252.md | Nightly Governance Report (20261227_1252 Asia/Taipei)
+- audits/nightly_governance_20261228_1320.md | Nightly Governance Report (20261228_1320 Asia/Taipei)
 - cli/cli_background_validation_report_20260119_1449.md | CLI 背景與使用說明 驗證報告 (20260119_1449)
 - cli/cli_status_report_20260119_1545.md | AAA CLI Status Report (v0.1)
 - github_audit_report_20260121_1746.md | GitHub AAA v0.1 Audit Report
@@ -714,6 +715,7 @@
 - github_audit_report_20261225_0506.md | GitHub AAA v0.1 Audit Report
 - github_audit_report_20261226_0504.md | GitHub AAA v0.1 Audit Report
 - github_audit_report_20261227_0452.md | GitHub AAA v0.1 Audit Report
+- github_audit_report_20261228_0520.md | GitHub AAA v0.1 Audit Report
 - milestones/MOVED.md | MOVED
 - roadmap/aaa_v1.0_gap_report_external_20260124.md | AAA v1.0 Gap Report (External, 2026-01-24)
 - roadmap/aaa_v1.0_gap_report_internal_20260124.md | AAA v1.0 Gap Report (Internal, 2026-01-24)
